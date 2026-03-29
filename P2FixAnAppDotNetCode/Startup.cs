@@ -49,6 +49,8 @@ namespace P2FixAnAppDotNetCode
                     new CultureInfo("en"),
                     new CultureInfo("fr-FR"),
                     new CultureInfo("fr"),
+                    new CultureInfo("wo"),
+                    new CultureInfo("wo-SN"),
                 };
 
                 opts.DefaultRequestCulture = new RequestCulture("en");
