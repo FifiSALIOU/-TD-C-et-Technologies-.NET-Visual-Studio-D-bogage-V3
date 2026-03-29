@@ -1,4 +1,4 @@
-﻿@model P2FixAnAppDotNetCode.Models.ViewModels.LanguageViewModel
+@model P2FixAnAppDotNetCode.Models.ViewModels.LanguageViewModel
 
 <form asp-action="ChangeUiLanguage" asp-controller="Language" method="post">
     <div class="form-group">
@@ -8,7 +8,7 @@
                 <option disabled selected style="font-style:italic">@Localizer["ChangeLanguage"]</option>
                 <option value="English">@Localizer["LanguageEnglish"]</option>
                 <option value="French">@Localizer["LanguageFrench"]</option>
-                <option value="Spanish">@Localizer["LanguageSpanish"]</option>
+                <option value="Wolof">@Localizer["LanguageWolof"]</option>
             </select>
         </div>
         <input type="hidden" name="returnUrl"
